@@ -6,7 +6,7 @@
 
 - 🕑 spent more hours in chatgpt than in vs code
 
-- 🆒 frequently practicing on CodeForces
+- 🆒 practicing on CodeForces (sometimes)
 
 - 🤖 currently learning something about Rust
 
