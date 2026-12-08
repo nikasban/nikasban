@@ -2,7 +2,7 @@
 
 - 💻 C++ / Python developer
 
-- ❤️ Arch / NixOS fan (still on windows 11 btw)
+- ❤️ i use arch btw
 
 - 🕑 spent more hours in chatgpt than in vs code
 
