@@ -8,7 +8,7 @@
 
 - 🆒 frequently practicing on CodeForces
 
-- 🤖 currently learning something about AIs and ML
+- 🤖 currently learning something about Rust
 
 - 👍 vibik shmibik / normik kombikormik
 <!--
